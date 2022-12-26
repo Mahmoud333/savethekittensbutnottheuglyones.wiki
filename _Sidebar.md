@@ -1,1 +1,2 @@
-# sidebar 1
+# this is the side bar
+**sidebar 1**
